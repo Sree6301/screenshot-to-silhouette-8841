@@ -57,7 +57,7 @@ export function App() {
   return (
     <AppProvider>
       <ToastProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Suspense fallback={<AdminRouteFallback />}>
             <Routes>
               {/* Public Auth Routes */}
